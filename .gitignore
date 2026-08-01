@@ -1,0 +1,13 @@
+# NUNCA versionar: guarda a chave de API da Groq (Passo 5a do setup).
+audio.json
+
+# Relatórios do /dgclaw-lite:doctor — gerados localmente, sob demanda.
+diagnostico-*.md
+
+# Modelos e cache do faster-whisper, se você escolher a transcrição local.
+transcrever.py
+__pycache__/
+
+# Lixo de sistema
+.DS_Store
+Thumbs.db
